@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACDC UNIVERAL - Tracer Study Universitas Almarisah Madani</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #f8fafc;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .brand-maroon { background-color: #7a1228; }
+        .text-brand-maroon { color: #7a1228; }
+        .border-brand-maroon { border-color: #7a1228; }
+        .brand-green { background-color: #15803d; }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="bg-white shadow-md border-b-4 border-brand-maroon sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <!-- LOGO ASLI ACDC UNIVERAL -->
+                <img src="logo-upt.png" alt="Logo ACDC UNIVERAL" class="h-16 w-16 object-contain">
+
+                <!-- LOGO ASLI UNIVERSITAS ALMARISAH MADAN -->
+                <img src="logo-univ.png" alt="Logo Universitas Almarisah Madan" class="h-16 w-16 object-contain">
+
+                <div>
+                    <h1 class="text-lg md:text-xl font-bold text-brand-maroon leading-tight">ACDC UNIVERAL</h1>
+                    <p class="text-xs md:text-sm text-gray-600 font-semibold">Universitas Almarisah Madani</p>
+                </div>
+            </div>
+            <div class="hidden md:block">
+                <a href="#kuesioner-utama" class="brand-maroon text-white px-4 py-2 rounded font-semibold text-sm hover:opacity-90 transition">Isi Tracer Study</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="bg-gradient-to-r from-[#7a1228] to-[#4a0815] text-white py-12 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <span class="bg-yellow-500 text-gray-900 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">ACDC UNIVERAL • Pusat Tracer Study 2023</span>
+            <h2 class="text-2xl md:text-4xl font-extrabold mt-4 mb-3">Portal Tracer Study & Kuesioner Stakeholder</h2>
+            <p class="text-gray-200 text-sm md:text-base max-w-2xl mx-auto">
+                Kontribusi Anda sangat berharga untuk peningkatan mutu pendidikan di Universitas Almarisah Madani sesuai standar pelaporan Kementerian Riset, Teknologi, dan Pendidikan Tinggi.
+            </p>
+
+            <!-- TOMBOL SHARE LINK ALUMNI -->
+            <div class="mt-6 flex flex-wrap justify-center gap-3">
+                <button onclick="copyShareLink()" class="bg-white text-brand-maroon font-bold px-5 py-2.5 rounded-lg shadow hover:bg-gray-100 transition text-sm flex items-center gap-2">
+                    🔗 Salin Link Untuk Alumni
+                </button>
+                <a id="waShareBtn" href="#" target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-2.5 rounded-lg shadow transition text-sm flex items-center gap-2">
+                    💬 Bagikan via WhatsApp
+                </a>
+            </div>
+            <p id="shareFeedback" class="text-xs text-yellow-300 mt-2 hidden">Link berhasil disalin! Silakan kirim ke grup alumni.</p>
+        </div>
+    </section>
+
+    <!-- KONTEN UTAMA -->
+    <main class="max-w-5xl mx-auto px-4 py-10 space-y-10">
+
+        <!-- BAGIAN 1: LINK KUESIONER UTAMA KEMDIKTISAINTEK -->
+        <section id="kuesioner-utama" class="bg-white rounded-xl shadow-md p-6 md:p-8 border-l-8 border-brand-maroon text-center">
+            <h3 class="text-xl md:text-2xl font-bold text-gray-800 mb-2">1. Kuesioner Tracer Study Kemdiktisaintek</h3>
+            <p class="text-gray-600 mb-6 text-sm md:text-base">
+                Kuesioner ini ditujukan untuk <strong>Alumni / Lulusan Universitas Almarisah Madani</strong>. Silakan klik tombol di bawah untuk mengisi langsung pada portal resmi Kementerian.
+            </p>
+            <a href="https://tracerstudy.kemdiktisaintek.go.id/kuesioner" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center justify-center bg-[#7a1228] hover:bg-[#5e0c1d] text-white font-bold py-4 px-8 rounded-lg shadow-lg transition transform hover:-translate-y-0.5 text-lg">
+                <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                </svg>
+                Buka Kuesioner Kemdiktisaintek
+            </a>
+            <p class="text-xs text-gray-400 mt-4">Link: https://tracerstudy.kemdiktisaintek.go.id/kuesioner</p>
+        </section>
+
+        <!-- BAGIAN 2: FORM DATA ALUMNI (LINK SHARE KHUSUS ALUMNI) -->
+        <section id="form-alumni" class="bg-white rounded-xl shadow-md p-6 md:p-8 border-t-4 border-blue-600">
+            <div class="mb-6 border-b pb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-100 px-3 py-1 rounded">Form Data Alumni</span>
+                <h3 class="text-xl md:text-2xl font-bold text-gray-800 mt-2">2. Pendataan Awal Alumni (Sebelum ke Kemdiktisaintek)</h3>
+                <p class="text-gray-600 text-sm mt-1">
+                    Isi data singkat berikut agar tim ACDC UNIVERAL dapat memverifikasi status kelulusan Anda sebelum mengarahkan ke kuesioner resmi Kementerian.
+                </p>
+            </div>
+
+            <form action="https://formsubmit.co/fhahrimubarak89@gmail.com" method="POST" class="space-y-4">
+                <input type="hidden" name="_subject" value="Data Alumni Baru - Tracer Study UNIVERAL">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">Nama Lengkap & Gelar <span class="text-red-500">*</span></label>
+                        <input type="text" name="Nama_Alumni" required class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Contoh: Ahmad Fauzi, S.Kep">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">NIM / Tahun Lulus <span class="text-red-500">*</span></label>
+                        <input type="text" name="NIM_Tahun_Lulus" required class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Contoh: 2023 / Lulus 2023">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">Program Studi <span class="text-red-500">*</span></label>
+                        <input type="text" name="Program_Studi" required class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Contoh: S1 Keperawatan / D3 Kebidanan">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">Status Saat Ini <span class="text-red-500">*</span></label>
+                        <select name="Status_Saat_Ini" required class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600">
+                            <option value="">-- Pilih Status --</option>
+                            <option value="Bekerja">Bekerja</option>
+                            <option value="Wirausaha">Wirausaha / Berwirausaha</option>
+                            <option value="Melanjutkan Studi">Melanjutkan Studi</option>
+                            <option value="Sedang Mencari Kerja">Sedang Mencari Kerja</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">Email Aktif / No. WhatsApp <span class="text-red-500">*</span></label>
+                        <input type="text" name="Kontak_Alumni" required class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="email@anda.com / 08xxxxxxxxxx">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">Instansi / Tempat Kerja (Jika Ada)</label>
+                        <input type="text" name="Instansi_Alumni" class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Nama RS / Puskesmas / Perusahaan">
+                    </div>
+                </div>
+
+                <div class="text-center pt-2">
+                    <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg shadow-md transition w-full md:w-auto">
+                        Simpan Data Alumni & Lanjut ke Kuesioner
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- BAGIAN 3: KUESIONER STAKEHOLDER (PENGGUNA LULUSAN) -->
+        <section class="bg-white rounded-xl shadow-md p-6 md:p-8 border-t-4 border-brand-green">
+            <div class="mb-6 border-b pb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-green-700 bg-green-100 px-3 py-1 rounded">Form Internal</span>
+                <h3 class="text-xl md:text-2xl font-bold text-gray-800 mt-2">3. Kuesioner Stakeholder (Pengguna Lulusan)</h3>
+                <p class="text-gray-600 text-sm mt-1">
+                    Mohon kesediaan Bapak/Ibu pimpinan/HRD/atasan langsung untuk menilai kualitas lulusan Universitas Almarisah Madani yang bekerja di instansi/perusahaan Anda.
+                </p>
+            </div>
+
+            <form action="https://formsubmit.co/fhahrimubarak89@gmail.com" method="POST" class="space-y-6">
+                <input type="hidden" name="_subject" value="Hasil Kuesioner Stakeholder - Universitas Almarisah Madani">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+
+                <!-- DATA IDENTITAS STAKEHOLDER -->
+                <div class="bg-gray-50 p-4 rounded-lg space-y-4 border">
+                    <h4 class="font-bold text-brand-maroon">A. Identitas Pengguna Lulusan / Stakeholder</h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-semibold mb-1">Nama Instansi / Perusahaan <span class="text-red-500">*</span></label>
+                            <input type="text" name="Nama_Instansi" required class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#7a1228]" placeholder="Contoh: RS/Puskesmas/PT...">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-1">Nama Responden (Pimpinan/HRD/Atasan) <span class="text-red-500">*</span></label>
+                            <input type="text" name="Nama_Responden" required class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#7a1228]" placeholder="Nama lengkap & Gelar">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-1">Jabatan <span class="text-red-500">*</span></label>
+                            <input type="text" name="Jabatan" required class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#7a1228]" placeholder="Contoh: Direktur / Kepala Bagian SDM">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-1">Email / No. WhatsApp Instansi <span class="text-red-500">*</span></label>
+                            <input type="text" name="Kontak_Instansi" required class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#7a1228]" placeholder="email@instansi.com / 08xxxx">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">Jumlah Alumni Universitas Almarisah Madani yang Bekerja di Instansi Anda <span class="text-red-500">*</span></label>
+                        <input type="text" name="Jumlah_Alumni" required class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#7a1228]" placeholder="Contoh: 3 orang">
+                    </div>
+                </div>
+
+                <!-- PENILAIAN ASPEK KINERJA LULUSAN -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-brand-maroon">B. Penilaian Kinerja Lulusan (Skala 1 - 5)</h4>
+                    <p class="text-sm text-gray-600">
+                        Keterangan Skala: <strong>5 = Sangat Baik</strong>, <strong>4 = Baik</strong>, <strong>3 = Cukup</strong>, <strong>2 = Kurang</strong>, <strong>1 = Sangat Kurang</strong>.
+                    </p>
+
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm text-left border">
+                            <thead class="bg-[#7a1228] text-white">
+                                <tr>
+                                    <th class="p-3 w-1/2">Aspek Penilaian Lulusan</th>
+                                    <th class="p-2 text-center">1</th>
+                                    <th class="p-2 text-center">2</th>
+                                    <th class="p-2 text-center">3</th>
+                                    <th class="p-2 text-center">4</th>
+                                    <th class="p-2 text-center">5</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y">
+                                <tr>
+                                    <td class="p-3 font-medium">1. Etika (Integritas, sopan santun, tanggung jawab)</td>
+                                    <td class="p-2 text-center"><input type="radio" name="Etika" value="1" required></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Etika" value="2"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Etika" value="3"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Etika" value="4"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Etika" value="5"></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">2. Keahlian pada bidang ilmu (Kompetensi profesi/akademik)</td>
+                                    <td class="p-2 text-center"><input type="radio" name="Keahlian_Bidang_Ilmu" value="1" required></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Keahlian_Bidang_Ilmu" value="2"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Keahlian_Bidang_Ilmu" value="3"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Keahlian_Bidang_Ilmu" value="4"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Keahlian_Bidang_Ilmu" value="5"></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">3. Kemampuan berbahasa Inggris (Lisan & Tulisan)</td>
+                                    <td class="p-2 text-center"><input type="radio" name="Bahasa_Inggris" value="1" required></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Bahasa_Inggris" value="2"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Bahasa_Inggris" value="3"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Bahasa_Inggris" value="4"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Bahasa_Inggris" value="5"></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">4. Penggunaan Teknologi Informasi (Komputer, aplikasi kerja, digitalisasi)</td>
+                                    <td class="p-2 text-center"><input type="radio" name="Teknologi_Informasi" value="1" required></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Teknologi_Informasi" value="2"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Teknologi_Informasi" value="3"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Teknologi_Informasi" value="4"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Teknologi_Informasi" value="5"></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">5. Komunikasi (Kemampuan menyampaikan gagasan/presentasi)</td>
+                                    <td class="p-2 text-center"><input type="radio" name="Komunikasi" value="1" required></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Komunikasi" value="2"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Komunikasi" value="3"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Komunikasi" value="4"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Komunikasi" value="5"></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">6. Kerja sama tim (Teamwork & kolaborasi)</td>
+                                    <td class="p-2 text-center"><input type="radio" name="Kerjasama_Tim" value="1" required></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Kerjasama_Tim" value="2"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Kerjasama_Tim" value="3"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Kerjasama_Tim" value="4"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Kerjasama_Tim" value="5"></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">7. Pengembangan diri (Inisiatif, belajar hal baru, adaptif)</td>
+                                    <td class="p-2 text-center"><input type="radio" name="Pengembangan_Diri" value="1" required></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Pengembangan_Diri" value="2"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Pengembangan_Diri" value="3"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Pengembangan_Diri" value="4"></td>
+                                    <td class="p-2 text-center"><input type="radio" name="Pengembangan_Diri" value="5"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- SARAN & MASUKAN -->
+                <div class="bg-gray-50 p-4 rounded-lg space-y-3 border">
+                    <h4 class="font-bold text-brand-maroon">C. Saran & Masukan Kurikulum</h4>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">Menurut Anda, kompetensi apa yang perlu ditingkatkan dari lulusan Universitas Almarisah Madani?</label>
+                        <textarea name="Saran_Kompetensi" rows="3" class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#7a1228]" placeholder="Tuliskan saran Anda..."></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">Apakah instansi Anda bersedia menerima mahasiswa magang / kerja sama rekrutmen alumni ke depannya?</label>
+                        <select name="Kesediaan_Kerjasama" class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#7a1228]">
+                            <option value="Ya, Bersedia">Ya, Bersedia</option>
+                            <option value="Belum / Tidak">Belum / Tidak</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="text-center pt-2">
+                    <button type="submit" class="bg-[#15803d] hover:bg-green-800 text-white font-bold py-3 px-8 rounded-lg shadow-md transition w-full md:w-auto">
+                        Kirim Kuesioner Stakeholder
+                    </button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-300 py-6 mt-12 text-center text-sm">
+        <div class="max-w-5xl mx-auto px-4">
+            <p class="font-bold text-white mb-1">ACDC UNIVERAL - Universitas Almarisah Madani</p>
+            <p class="mb-2">Pusat Tracer Study & Kemitraan Alumni (2023)</p>
+            <p class="text-gray-500 text-xs">Email Pengelola: <a href="mailto:fhahrimubarak89@gmail.com" class="underline hover:text-white">fhahrimubarak89@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <!-- SCRIPT UNTUK SHARE LINK ALUMNI -->
+    <script>
+        function getShareUrl() {
+            const baseUrl = window.location.href.split('#')[0];
+            return baseUrl + '#form-alumni';
+        }
+
+        function updateWaLink() {
+            const shareUrl = getShareUrl();
+            const text = encodeURIComponent(
+                "Halo Rekan Alumni Universitas Almarisah Madani (ACDC UNIVERAL) 2023,\n\n" +
+                "Yuk lengkapi pendataan Tracer Study & isi kuesioner Kemdiktisaintek melalui link berikut:\n" +
+                shareUrl + "\n\nTerima kasih atas partisipasinya!"
+            );
+            document.getElementById('waShareBtn').href = "https://wa.me/?text=" + text;
+        }
+
+        function copyShareLink() {
+            const shareUrl = getShareUrl();
+            navigator.clipboard.writeText(shareUrl).then(() => {
+                const fb = document.getElementById('shareFeedback');
+                fb.classList.remove('hidden');
+                setTimeout(() => fb.classList.add('hidden'), 3000);
+            });
+        }
+
+        updateWaLink();
+    </script>
+
+</body>
+</html>
